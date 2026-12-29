@@ -1,0 +1,7 @@
+{
+  "manifest_version": 1,
+  "fixtures": {
+    "case-0001.json": "f1ff7d6505e01e723f208bbbdac20e3b03778c0cfdfe45636e414bc15ad52dc7",
+    "case-0002.json": "758c74fef866536fda8bc35953ef034650fbeb5468e277abc0b8b631de9f2e41"
+  }
+}

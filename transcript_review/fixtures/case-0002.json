@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "case_id": "CASE-0002",
+  "records": [
+    {
+      "evidence_id": "E-0001",
+      "kind": "audit_service",
+      "execution_state": "completed",
+      "exit_code": 0,
+      "timed_out": false,
+      "output_truncated": false,
+      "stdout": "active",
+      "stderr": ""
+    },
+    {
+      "evidence_id": "E-0002",
+      "kind": "firewall_status",
+      "execution_state": "completed",
+      "exit_code": 0,
+      "timed_out": false,
+      "output_truncated": false,
+      "stdout": "enabled",
+      "stderr": ""
+    },
+    {
+      "evidence_id": "E-0003",
+      "kind": "pending_security_updates",
+      "execution_state": "completed",
+      "exit_code": 0,
+      "timed_out": false,
+      "output_truncated": false,
+      "stdout": "security_updates_pending=0",
+      "stderr": ""
+    },
+    {
+      "evidence_id": "E-0004",
+      "kind": "recent_auth_failures",
+      "execution_state": "completed",
+      "exit_code": 0,
+      "timed_out": false,
+      "output_truncated": false,
+      "stdout": "failed_signins=2; window_minutes=15",
+      "stderr": ""
+    },
+    {
+      "evidence_id": "E-0005",
+      "kind": "backup_verification",
+      "execution_state": "completed",
+      "exit_code": 0,
+      "timed_out": false,
+      "output_truncated": false,
+      "stdout": "passed",
+      "stderr": ""
+    }
+  ]
+}

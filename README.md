@@ -1,5 +1,14 @@
 # Local Qwen Coder, Ridge 3.7, Bonsai, K2 and DeepHat agent with Kali shell mode
 
+## Offline transcript review
+
+The [transcript review demo](transcript_review/README.md) provides an independent, synthetic-only evidence reviewer with a local SHA-256 fixture manifest, explicit uncertainty and text, JSON and static HTML reports. It requires only Python 3.12+; it does not run Kali commands or use a model.
+
+```sh
+python -B transcript_review/review.py
+```
+
+
 ## Current Strata Coder agent
 
 `launch-agent.cmd` (or `launch-strata.cmd`) connects to the existing Coder server
